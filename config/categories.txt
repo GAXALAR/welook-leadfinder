@@ -1,0 +1,5 @@
+hotels
+motorbike rental
+restaurants
+cafes
+beauty salons
